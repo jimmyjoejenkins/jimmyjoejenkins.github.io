@@ -37,6 +37,30 @@ p.tagline { font-size: 1.3em; color: #aaa; margin-top: 16px; }
 .social-links a { color: #aaa; text-decoration: none; font-size: 0.95em; border: 1px solid #333; padding: 10px 20px; border-radius: 8px; }
 footer { text-align: center; padding: 40px; color: #555; font-size: 0.85em; line-height: 1.8; }
 footer a { color: #777; }
+.badge a.new-link { color: #bbb; text-decoration: none; font-size: 0.95em; }
+.badge a.new-link b { color: #f5c842; }
+.colormatch { border-top: 1px solid #222; padding: 70px 20px 60px; }
+.colormatch .inner { max-width: 800px; margin: 0 auto; }
+.cm-head { display: flex; align-items: center; gap: 22px; }
+.cm-head img { width: 96px; height: 96px; flex: none; }
+.cm-head h2 { font-size: 2em; letter-spacing: -0.5px; }
+.cm-head h2 span { color: #f5c842; }
+.cm-head p { color: #888; margin-top: 6px; }
+.cm-soon { display: inline-block; margin-top: 12px; color: #f5c842; border: 1px solid #f5a623; padding: 6px 14px; border-radius: 8px; font-size: 0.9em; }
+.cm-lead { color: #bbb; font-size: 1.15em; line-height: 1.7; margin: 30px 0; }
+.cm-shot { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid #222; }
+.cm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 40px; }
+.cm-grid h3 { color: #f5c842; font-size: 1.15em; margin: 16px 0 6px; }
+.cm-grid p { color: #bbb; line-height: 1.7; }
+.cm-list { list-style: none; margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+.cm-list li { color: #bbb; line-height: 1.6; padding-left: 18px; position: relative; }
+.cm-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 7px; height: 7px; border-radius: 2px; background: #f5c842; }
+.cm-list b { color: #fff; font-weight: 600; }
+.cm-note { color: #666; font-size: 0.8em; line-height: 1.6; margin-top: 36px; }
+@media (max-width: 640px) {
+  .cm-grid, .cm-list { grid-template-columns: 1fr; }
+  .cm-head { flex-direction: column; text-align: center; }
+}
 </style>
 </head>
 <body>
@@ -47,6 +71,7 @@ footer a { color: #777; }
 <div class="badge">
 <a href="https://apps.apple.com/app/muraleye/id6775072159"><img src="appstore.svg" alt="Download on the App Store" style="height:54px;"></a>
 <a class="store-link" href="/store">The Fort Worth Store</a>
+<a class="new-link" href="#color-match"><b>New</b> &middot; MuralEye Color Match for Mac &darr;</a>
 </div>
 <p class="patent">MuralEye&reg; &mdash; Patent Pending USPTO #64/097,844 &middot; Trademark Serial #99855194</p>
 </header>
@@ -80,6 +105,42 @@ footer a { color: #777; }
 <p>Jimmy Joe Jenkins is a Fort Worth, Texas muralist with 52 years of experience painting public art, commissioned murals, and large-scale works. He built MuralEye because no tool like it existed — so he created it himself.</p>
 </div>
 </div>
+
+<section class="colormatch" id="color-match">
+<div class="inner">
+<div class="cm-head">
+<img src="images/color-match/icon.png" alt="MuralEye Color Match icon">
+<div>
+<h2>MuralEye <span>Color Match</span></h2>
+<p>For Mac &middot; macOS</p>
+<span class="cm-soon">Coming soon to the Mac App Store</span>
+</div>
+</div>
+<p class="cm-lead">Find the paint that matches any color in any picture. Open a photo, a sketch, or a reference image, click a color, and get the closest paint with a match percentage.</p>
+<img class="cm-shot" src="images/color-match/1-match-and-loupe.jpg" alt="MuralEye Color Match showing a loupe over a photo and the closest matching paint" width="1600" height="1000" loading="lazy">
+<div class="cm-grid">
+<div>
+<img class="cm-shot" src="images/color-match/2-color-placement.jpg" alt="One palette color lit up in the picture while everything else is faded back" width="1600" height="1000" loading="lazy">
+<h3>See Where Each Color Goes</h3>
+<p>Click any color in your palette and the picture shows only that color, so you know exactly where it belongs before you paint.</p>
+</div>
+<div>
+<img class="cm-shot" src="images/color-match/3-shopping-list.jpg" alt="A scanned palette listing each paint and how many quarts to buy" width="1600" height="1000" loading="lazy">
+<h3>Know How Much Paint to Buy</h3>
+<p>Enter the size of your wall. Each color shows how much of the picture it covers and how many quarts to buy.</p>
+</div>
+</div>
+<ul class="cm-list">
+<li><b>Mixing recipes.</b> When one paint is not quite right, see which paints to combine to get closer.</li>
+<li><b>Midtones, not highlights.</b> Drag a box over an object to pick up its true color.</li>
+<li><b>Scan for a supply list.</b> One click finds the main colors in the whole picture.</li>
+<li><b>Print your palette.</b> A sheet with the picture, every swatch, and its paint.</li>
+<li><b>Artist and house paints.</b> Sherwin-Williams, Winsor &amp; Newton, Liquitex, Lanyani, Behr, and Valspar.</li>
+<li><b>Private by design.</b> Your pictures never leave your Mac. No account, no ads, no data collected.</li>
+</ul>
+<p class="cm-note">Color values, mixing recipes, and paint amounts are estimates; always confirm against a physical swatch. Paint brand and color names are trademarks of their respective owners. MuralEye Color Match is not affiliated with or endorsed by any paint manufacturer.</p>
+</div>
+</section>
 
 <footer>
 <p>&copy; 2026 Jimmy Joe Jenkins &middot; Fort Worth, Texas</p>
